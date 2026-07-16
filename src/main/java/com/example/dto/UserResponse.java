@@ -6,8 +6,14 @@ import com.fasterxml.jackson.annotation.JsonInclude;
 // propiedades que no sean NULL
 @JsonInclude(JsonInclude.Include.NON_NULL)
 public record UserResponse(
-        long id,
-        String name,
-        String password,
-        String dob
+    long id,
+    String name,
+    String password,
+    String dob,
+    String status,
+
+    /* A continuacion, se agregan campos para mapear la entidad Contact */
+
+    String mob,
+    String emailId
 ) {}
