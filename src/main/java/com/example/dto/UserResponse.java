@@ -1,5 +1,7 @@
 package com.example.dto;
 
+import java.util.Set;
+
 import com.fasterxml.jackson.annotation.JsonInclude;
 
 // La siguiente anotacion es para que el proceso de deserializacion solo muestre
@@ -13,7 +15,6 @@ public record UserResponse(
     String status,
 
     /* A continuacion, se agregan campos para mapear la entidad Contact */
-
-    String mob,
-    String emailId
+    Set<String> mob,
+    Set<String> emailId
 ) {}
